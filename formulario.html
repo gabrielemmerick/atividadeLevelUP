@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LevelUP - Cadastro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>   
+            <div class="logo">
+                <h1>LevelUP</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="formulario.html">Cadastro</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="cadastro-section">
+            <h2>Cadastro</h2>
+            <br>
+            <form method="post" action="enviaparabancodedados.php" class="cadastro">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+
+                    <label for="data">Data de Nascimento:</label>
+                    <input type="date" id="data" name="data" required>
+
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha" required>
+
+                    <label for="confsenha">Confirme a senha:</label>
+                    <input type="password" id="confsenha" name="confsenha" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Quais são seus jogos de interesse?</legend>
+
+                    
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="zelda">The Legend Of Zelda: Breath Of The Wild</option>
+                        <option value="zelda2">The Legend Of Zelda: Tears Of The Kingdom</option>
+                        <option value="lastofus">The Last of Us Part 2</option>
+                        <option value="godofwar">God of War: Ragnarok</option>
+                        <option value="death">Death Stranding 2: On the Beach</option>
+                        <option value="cyber">Cyberpunk 2077</option>
+                        <option value="clair">Clair Obscur: Expedition 33</option>
+                        <option value="ghost">Ghost of Yotei</option>
+                        <option value="hades">Hades 2</option>
+                        <option value="hogwarts">Hogwarts Legacy</option>
+                        <option value="Resident">Resident Evil Village</option>
+                        <option value="hollow">Hollow Knight: Silksong</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="zelda">The Legend Of Zelda: Breath Of The Wild</option>
+                        <option value="zelda2">The Legend Of Zelda: Tears Of The Kingdom</option>
+                        <option value="lastofus">The Last of Us Part 2</option>
+                        <option value="godofwar">God of War: Ragnarok</option>
+                        <option value="death">Death Stranding 2: On the Beach</option>
+                        <option value="cyber">Cyberpunk 2077</option>
+                        <option value="clair">Clair Obscur: Expedition 33</option>
+                        <option value="ghost">Ghost of Yotei</option>
+                        <option value="hades">Hades 2</option>
+                        <option value="hogwarts">Hogwarts Legacy</option>
+                        <option value="Resident">Resident Evil Village</option>
+                        <option value="hollow">Hollow Knight: Silksong</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="zelda">The Legend Of Zelda: Breath Of The Wild</option>
+                        <option value="zelda2">The Legend Of Zelda: Tears Of The Kingdom</option>
+                        <option value="lastofus">The Last of Us Part 2</option>
+                        <option value="godofwar">God of War: Ragnarok</option>
+                        <option value="death">Death Stranding 2: On the Beach</option>
+                        <option value="cyber">Cyberpunk 2077</option>
+                        <option value="clair">Clair Obscur: Expedition 33</option>
+                        <option value="ghost">Ghost of Yotei</option>
+                        <option value="hades">Hades 2</option>
+                        <option value="hogwarts">Hogwarts Legacy</option>
+                        <option value="Resident">Resident Evil Village</option>
+                        <option value="hollow">Hollow Knight: Silksong</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="zelda">The Legend Of Zelda: Breath Of The Wild</option>
+                        <option value="zelda2">The Legend Of Zelda: Tears Of The Kingdom</option>
+                        <option value="lastofus">The Last of Us Part 2</option>
+                        <option value="godofwar">God of War: Ragnarok</option>
+                        <option value="death">Death Stranding 2: On the Beach</option>
+                        <option value="cyber">Cyberpunk 2077</option>
+                        <option value="clair">Clair Obscur: Expedition 33</option>
+                        <option value="ghost">Ghost of Yotei</option>
+                        <option value="hades">Hades 2</option>
+                        <option value="hogwarts">Hogwarts Legacy</option>
+                        <option value="Resident">Resident Evil Village</option>
+                        <option value="hollow">Hollow Knight: Silksong</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="zelda">The Legend Of Zelda: Breath Of The Wild</option>
+                        <option value="zelda2">The Legend Of Zelda: Tears Of The Kingdom</option>
+                        <option value="lastofus">The Last of Us Part 2</option>
+                        <option value="godofwar">God of War: Ragnarok</option>
+                        <option value="death">Death Stranding 2: On the Beach</option>
+                        <option value="cyber">Cyberpunk 2077</option>
+                        <option value="clair">Clair Obscur: Expedition 33</option>
+                        <option value="ghost">Ghost of Yotei</option>
+                        <option value="hades">Hades 2</option>
+                        <option value="hogwarts">Hogwarts Legacy</option>
+                        <option value="Resident">Resident Evil Village</option>
+                        <option value="hollow">Hollow Knight: Silksong</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="zelda">The Legend Of Zelda: Breath Of The Wild</option>
+                        <option value="zelda2">The Legend Of Zelda: Tears Of The Kingdom</option>
+                        <option value="lastofus">The Last of Us Part 2</option>
+                        <option value="godofwar">God of War: Ragnarok</option>
+                        <option value="death">Death Stranding 2: On the Beach</option>
+                        <option value="cyber">Cyberpunk 2077</option>
+                        <option value="clair">Clair Obscur: Expedition 33</option>
+                        <option value="ghost">Ghost of Yotei</option>
+                        <option value="hades">Hades 2</option>
+                        <option value="hogwarts">Hogwarts Legacy</option>
+                        <option value="Resident">Resident Evil Village</option>
+                        <option value="hollow">Hollow Knight: Silksong</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="zelda">The Legend Of Zelda: Breath Of The Wild</option>
+                        <option value="zelda2">The Legend Of Zelda: Tears Of The Kingdom</option>
+                        <option value="lastofus">The Last of Us Part 2</option>
+                        <option value="godofwar">God of War: Ragnarok</option>
+                        <option value="death">Death Stranding 2: On the Beach</option>
+                        <option value="cyber">Cyberpunk 2077</option>
+                        <option value="clair">Clair Obscur: Expedition 33</option>
+                        <option value="ghost">Ghost of Yotei</option>
+                        <option value="hades">Hades 2</option>
+                        <option value="hogwarts">Hogwarts Legacy</option>
+                        <option value="Resident">Resident Evil Village</option>
+                        <option value="hollow">Hollow Knight: Silksong</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="zelda">The Legend Of Zelda: Breath Of The Wild</option>
+                        <option value="zelda2">The Legend Of Zelda: Tears Of The Kingdom</option>
+                        <option value="lastofus">The Last of Us Part 2</option>
+                        <option value="godofwar">God of War: Ragnarok</option>
+                        <option value="death">Death Stranding 2: On the Beach</option>
+                        <option value="cyber">Cyberpunk 2077</option>
+                        <option value="clair">Clair Obscur: Expedition 33</option>
+                        <option value="ghost">Ghost of Yotei</option>
+                        <option value="hades">Hades 2</option>
+                        <option value="hogwarts">Hogwarts Legacy</option>
+                        <option value="Resident">Resident Evil Village</option>
+                        <option value="hollow">Hollow Knight: Silksong</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="zelda">The Legend Of Zelda: Breath Of The Wild</option>
+                        <option value="zelda2">The Legend Of Zelda: Tears Of The Kingdom</option>
+                        <option value="lastofus">The Last of Us Part 2</option>
+                        <option value="godofwar">God of War: Ragnarok</option>
+                        <option value="death">Death Stranding 2: On the Beach</option>
+                        <option value="cyber">Cyberpunk 2077</option>
+                        <option value="clair">Clair Obscur: Expedition 33</option>
+                        <option value="ghost">Ghost of Yotei</option>
+                        <option value="hades">Hades 2</option>
+                        <option value="hogwarts">Hogwarts Legacy</option>
+                        <option value="Resident">Resident Evil Village</option>
+                        <option value="hollow">Hollow Knight: Silksong</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="zelda">The Legend Of Zelda: Breath Of The Wild</option>
+                        <option value="zelda2">The Legend Of Zelda: Tears Of The Kingdom</option>
+                        <option value="lastofus">The Last of Us Part 2</option>
+                        <option value="godofwar">God of War: Ragnarok</option>
+                        <option value="death">Death Stranding 2: On the Beach</option>
+                        <option value="cyber">Cyberpunk 2077</option>
+                        <option value="clair">Clair Obscur: Expedition 33</option>
+                        <option value="ghost">Ghost of Yotei</option>
+                        <option value="hades">Hades 2</option>
+                        <option value="hogwarts">Hogwarts Legacy</option>
+                        <option value="Resident">Resident Evil Village</option>
+                        <option value="hollow">Hollow Knight: Silksong</option>
+                    </select>
+                    
+                
+                    
+                    </div>
+
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Quais plataformas você mais utiliza?</legend>
+                    
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="steam" name="lojas" value="steam">
+                        <label for="steam">Steam</label>
+
+                        <input type="checkbox" id="epic" name="lojas" value="epic">
+                        <label for="epic">Epic Games</label>
+
+                        <input type="checkbox" id="nuuvem" name="lojas" value="nuuvem">
+                        <label for="nuuvem">Nuuvem</label>
+
+                        <input type="checkbox" id="playstation" name="lojas" value="playstation">
+                        <label for="playstation">Playstation Store</label>
+
+                        <input type="checkbox" id="nintendoeshop" name="lojas" value="nintendoeshop">
+                        <label for="nintendoeshop">Nintendo eShop</label>
+
+                        <input type="checkbox" id="microsoft" name="lojas" value="nmicrosoft">
+                        <label for="microsoft">Microsoft</label>
+                    </div>
+                    
+                    
+
+                </fieldset>
+            
+                <div class="botoes">
+                    <button type="submit">Cadastrar</button>
+                    <button type="reset">Limpar</button>
+                </div>
+
+            </form>
+
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 LevelUP - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

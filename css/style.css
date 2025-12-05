@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6rem;
+    color: #03051f;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1)), url('bg3.jpg');
+}
+
+main{
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 2rem;
+}
+
+footer{
+
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 3rem;
+}
+
+.cadastro-section{
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+}
+
+.cadastro-section h2{
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #1b2838;
+    font-weight: bolder;
+}
+
+fieldset{
+    border: 2px groove rgb(204, 204, 204);
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-color: #913df2;
+}
+
+legend{
+    font-weight: bold;
+    padding: 0 0.5rem;
+    color: #913df2;
+}
+
+label{
+    margin-bottom: 0.5rem;
+    display: block;
+    font-weight: 500;
+
+}
+
+label[for="cadastro"]{
+    margin-bottom: 0.5rem;
+    display: block;
+    font-weight: bolder;
+    text-align: center;
+}
+
+input, select, textarea{
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid;
+    border-radius: 20px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9s;
+    box-shadow: #333;
+    
+}
+
+input[name="data"] {
+    width: 20%;
+    padding: 0.8rem;
+    border: 2px solid;
+    border-radius: 20px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9s;
+    box-shadow: #333;
+}
+
+input[name="nome"] {
+    width: 40%;
+    padding: 0.8rem;
+    border: 2px solid;
+    border-radius: 20px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9s;
+    box-shadow: #333;
+}
+
+input[name="email"] {
+    width: 40%;
+    padding: 0.8rem;
+    border: 2px solid;
+    border-radius: 20px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9s;
+    box-shadow: #333;
+}
+
+input[name="telefone"] {
+    width: 20%;
+    padding: 0.8rem;
+    border: 2px solid;
+    border-radius: 20px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9s;
+    box-shadow: #333;
+}
+
+input[name="senha"] {
+    width: 30%;
+    padding: 0.8rem;
+    border: 2px solid;
+    border-radius: 20px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9s;
+    box-shadow: #333;
+}
+
+input[name="confsenha"] {
+    width: 30%;
+    padding: 0.8rem;
+    border: 2px solid;
+    border-radius: 20px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9s;
+    box-shadow: #333;
+}
+
+select{
+    width: 50%;
+    padding: 0.8rem;
+    border: 2px solid;
+    border-radius: 20px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9s;
+    box-shadow: #333;
+}
+
+
+
+input:focus, select:focus, textarea:focus{
+    outline: none;
+    border-color: #913df2;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.radio-group, .checkbox-group{
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0;
+    flex-wrap: wrap;
+}
+
+.radio-group input, .checkbox-group input{
+    width: auto;
+    margin-right: 0.5rem;
+    margin-bottom: 0;
+}
+
+.radio-group label, .checkbox-group label{
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.botoes{
+    text-align: center;
+    margin-top: 2rem;
+}
+
+button{
+    background: linear-gradient(135deg, #913df2 0%, #1b2838 150%);
+    color: aliceblue;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 0 0.5rem;
+    transition: transform 0.2s;  
+}
+
+button:hover{
+    transform: translateY(-2px);
+}
+
+button[type="reset"] {
+    background: gray;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-links {
+   display: flex;
+   list-style: none;
+   gap: 2rem; 
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    padding: 0.5rem 1rem;
+}
+
+.nav-links a:hover{
+    color: #913df2;
+    font-weight: b;
+}
+
+header{
+    background: linear-gradient(135deg, #ffffff 0%, #e9d5ff 150%);
+    padding: 1rem;
+    opacity: 100%;
+}
+
+h1{
+    color: #913df2;
+    font-style: italic;
+}
+
+h1.h1center{
+    align-items: center;
+    text-align: center;
+}
+
+h2{
+    color: #913df2;
+    font-style: italic;
+    align-items: center;
+    text-align: center;    
+}
+
+p{
+    margin-bottom: 0.5rem;
+    font-weight: lighter;
+    padding: 0 0.5rem;
+    
+}
